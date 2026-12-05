@@ -1,6 +1,6 @@
 # Behavioral Profiling & Identity Graph Blocklist
-# Updated: 2026-12-05 00:32 UTC
-# Domains: 402
+# Updated: 2026-12-05 15:05 UTC
+# Domains: 404
 
 2o7.net
 aax.amazon-adsystem.com
@@ -83,6 +83,8 @@ adserver.twitpic.com
 adserver.virginmedia.com
 adserver.waggonerguide.com
 adserver01.de
+adserver1-images.backbeatmedia.com
+adserver1.backbeatmedia.com
 adserverplus.com
 adserverpub.com
 adserversolutions.com
