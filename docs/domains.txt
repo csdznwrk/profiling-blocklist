@@ -1,5 +1,5 @@
 # Behavioral Profiling & Identity Graph Blocklist
-# Updated: 2026-12-08 22:58 UTC
+# Updated: 2026-12-09 09:12 UTC
 # Domains: 404
 
 2o7.net
